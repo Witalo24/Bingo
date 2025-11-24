@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bingo</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <main class="main">
+       <section class="conteudo">
+            <div class="cabecalho">
+                <h1>BINGO</h1>
+            </div>
+
+            <div class="numeros_sorteados">
+                <span class="titulo">Número Sorteado:</span>
+                <div class="bola">
+                    <span id="numero_sorteado">--</span>
+                </div>
+            </div>
+
+            <div class="botoes">
+                <button class="buttons button_sortear" onclick="gerarNumero()">Sortear Número</button>
+                <button class="buttons button_reiniciar" onclick="reiniciar()">Reiniciar</button>
+            </div>
+           <span class="mensagem" id="mensagem"></span>
+
+            <div class="container_numeros_sorteados">
+                <span class="titulo">Números já sorteados:</span>
+                <div class="div_numeros" id="numeros_sorteados"></div>
+            </div>
+       
+       </section>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
